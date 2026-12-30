@@ -1,3 +1,4 @@
 bin/
 config.yaml
 config.yml
+dist/
